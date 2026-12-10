@@ -1,0 +1,16 @@
+{
+  "name": "haven-women-safety-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first women's safety web app and PWA with SOS countdown, trusted contacts, on-demand location sharing, check-in timer, safety guide, and privacy controls.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check server.mjs && node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

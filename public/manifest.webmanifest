@@ -1,0 +1,25 @@
+{
+  "name": "Haven — Personal Safety Companion",
+  "short_name": "Haven",
+  "description": "Calm, mobile-first personal safety companion with SOS countdown, trusted contacts, on-demand location sharing, check-in timer, and safety guide.",
+  "start_url": "/#home",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F5F1",
+  "theme_color": "#124E54",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Haven maskable icon">
+  <rect width="128" height="128" fill="#124E54"/>
+  <path d="M64 28L92 39.5V62.5C92 80.5 80 95 64 100.5C48 95 36 80.5 36 62.5V39.5L64 28Z" fill="#F7F5F1"/>
+  <circle cx="64" cy="62" r="11.5" fill="#124E54"/>
+  <circle cx="64" cy="62" r="5" fill="#C82333"/>
+</svg>

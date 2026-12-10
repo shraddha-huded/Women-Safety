@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Haven shield icon">
+  <rect width="128" height="128" rx="28" fill="#124E54"/>
+  <path d="M64 20L98 34V62C98 84.5 83.4 102.3 64 109C44.6 102.3 30 84.5 30 62V34L64 20Z" fill="#F7F5F1"/>
+  <circle cx="64" cy="61" r="14" fill="#124E54"/>
+  <circle cx="64" cy="61" r="6" fill="#C82333"/>
+</svg>
