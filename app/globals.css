@@ -1059,3 +1059,22 @@ a {
     scroll-behavior: auto !important;
   }
 }
+
+.activity-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: var(--text-secondary, inherit);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.app-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary, inherit);
+}
